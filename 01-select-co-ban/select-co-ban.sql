@@ -1,45 +1,29 @@
--- Bài: Tạo bảng, xóa bảng và SELECT cơ bản
--- Nguồn: Youtube: Bro Code
+# SQL Cơ bản: Tạo bảng, Sửa bảng, Xóa bảng & SELECT
 
--- ==========================================
--- 1. TẠO BẢNG (CREATE TABLE)
--- ==========================================
-CREATE TABLE ten_bang (
-    id INT PRIMARY KEY,
-    cot_1 VARCHAR(100) NOT NULL,
-    cot_2 INT
-);
+- Phần: SQL Cơ bản (DDL & DQL)
+- Độ khó cảm nhận: dễ
 
--- ==========================================
--- 2. XÓA BẢNG (DROP TABLE)
--- ==========================================
--- Xóa hẳn bảng và toàn bộ dữ liệu bên trong
-DROP TABLE IF EXISTS ten_bang;
+## Bài này dạy gì:
 
--- Chỉ xóa sạch dữ liệu bên trong, giữ lại cấu trúc bảng
--- TRUNCATE TABLE ten_bang;
+Các lệnh cơ bản để tạo bảng, xóa bảng, chỉnh sửa cấu trúc bảng (thêm/xóa/sửa tên/sửa kiểu dữ liệu/đổi vị trí cột, đổi tên bảng) và truy vấn dữ liệu với `SELECT`.
 
--- ==========================================
--- 3. THÊM DỮ LIỆU MẪU (ĐỂ TEST SELECT)
--- ==========================================
--- Lưu ý: Tạo lại bảng ở bước 1 trước khi chạy đoạn dưới nếu đã DROP
-INSERT INTO ten_bang (id, cot_1, cot_2)
-VALUES 
-    (1, 'Ban A', 5),
-    (2, 'Ban B', 15),
-    (3, 'Ban C', 20);
+## Lệnh / cú pháp đã dùng
 
--- ==========================================
--- 4. SELECT CƠ BẢN
--- ==========================================
--- Lấy toàn bộ cột và dòng của bảng
-SELECT * FROM ten_bang;
+- `CREATE TABLE ten_bang (...)` : Tạo bảng mới (ví dụ: `CREATE TABLE sinhvien (id INT PRIMARY KEY, ten VARCHAR(100), tuoi INT);`)
+- `DROP TABLE IF EXISTS ten_bang` : Xóa hẳn bảng và toàn bộ dữ liệu bên trong
+- `TRUNCATE TABLE ten_bang` : Chỉ xóa sạch dữ liệu, giữ lại cấu trúc bảng
+- `ALTER TABLE ten_bang ADD cot_moi INT` : Thêm cột mới vào cuối bảng
+- `ALTER TABLE ten_bang DROP COLUMN cot_cu` : Xóa một cột khỏi bảng
+- `ALTER TABLE ten_bang MODIFY COLUMN cot_1 VARCHAR(255)` : Sửa kiểu dữ liệu của cột (cú pháp MySQL)
+- `ALTER TABLE ten_bang MODIFY COLUMN cot_1 VARCHAR(100) FIRST` : Đưa cột lên vị trí đầu tiên trong bảng (MySQL)
+- `ALTER TABLE ten_bang MODIFY COLUMN cot_2 INT AFTER cot_1` : Di chuyển cột `cot_2` xuống đứng ngay sau `cot_1` (MySQL)
+- `ALTER TABLE ten_bang RENAME COLUMN ten_cu TO ten_moi` : Đổi tên cột
+- `ALTER TABLE ten_cu RENAME TO ten_moi` : Đổi tên bảng (hoặc dùng `RENAME TABLE ten_cu TO ten_moi;`)
+- `INSERT INTO ten_bang (cot_1, cot_2) VALUES (...)` : Thêm dữ liệu mẫu vào bảng
+- `SELECT * FROM ten_bang` : Lấy toàn bộ cột và dòng của bảng
+- `SELECT cot_1, cot_2 FROM ten_bang` : Chỉ lấy một số cột cụ thể
+- `SELECT cot_1 FROM ten_bang WHERE cot_2 > 10` : Lọc dữ liệu theo điều kiện
 
--- Chỉ lấy một số cột
-SELECT cot_1, cot_2 FROM ten_bang;
+## Chỗ mình bị kẹt và cách gỡ
 
--- Lọc theo điều kiện
-SELECT cot_1 FROM ten_bang WHERE cot_2 > 10;
-
--- Học được:
--- Cách tạo, xóa bảng và những lệnh select cơ bản
+Không có
