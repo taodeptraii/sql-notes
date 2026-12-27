@@ -1,9 +1,9 @@
 # SQL Notes
 
-Ghi chú và bài tập tự học SQL, viết bằng lời của mình.
-Mỗi file `.sql` có comment giải thích câu lệnh làm gì.
+Self-study SQL notes and exercises, written in my own words.
+Each `.sql` file includes comments explaining what the statements do.
 
-📈 Đang học: Youtube: Bro Code
+📈 Currently learning: Youtube: Bro Code
 
-## Mục lục
-- [01 - SELECT cơ bản](01-select-co-ban/)
+## Table of Contents
+- [01 - Basic SELECT](01-select-co-ban/)

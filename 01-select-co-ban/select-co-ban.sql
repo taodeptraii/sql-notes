@@ -1,29 +1,29 @@
-# SQL Cơ bản: Tạo bảng, Sửa bảng, Xóa bảng & SELECT
+# SQL Basics: Create Table, Alter Table, Drop Table & SELECT
 
-- Phần: SQL Cơ bản (DDL & DQL)
-- Độ khó cảm nhận: dễ
+- Section: SQL Basics (DDL & DQL)
+- Perceived difficulty: easy
 
-## Bài này dạy gì:
+## What this lesson teaches:
 
-Các lệnh cơ bản để tạo bảng, xóa bảng, chỉnh sửa cấu trúc bảng (thêm/xóa/sửa tên/sửa kiểu dữ liệu/đổi vị trí cột, đổi tên bảng) và truy vấn dữ liệu với `SELECT`.
+Basic commands to create tables, delete tables, modify table structures (add/drop/rename columns, change data types/reorder columns, rename tables), and query data with `SELECT`.
 
-## Lệnh / cú pháp đã dùng
+## Commands / syntax used
 
-- `CREATE TABLE ten_bang (...)` : Tạo bảng mới (ví dụ: `CREATE TABLE sinhvien (id INT PRIMARY KEY, ten VARCHAR(100), tuoi INT);`)
-- `DROP TABLE IF EXISTS ten_bang` : Xóa hẳn bảng và toàn bộ dữ liệu bên trong
-- `TRUNCATE TABLE ten_bang` : Chỉ xóa sạch dữ liệu, giữ lại cấu trúc bảng
-- `ALTER TABLE ten_bang ADD cot_moi INT` : Thêm cột mới vào cuối bảng
-- `ALTER TABLE ten_bang DROP COLUMN cot_cu` : Xóa một cột khỏi bảng
-- `ALTER TABLE ten_bang MODIFY COLUMN cot_1 VARCHAR(255)` : Sửa kiểu dữ liệu của cột (cú pháp MySQL)
-- `ALTER TABLE ten_bang MODIFY COLUMN cot_1 VARCHAR(100) FIRST` : Đưa cột lên vị trí đầu tiên trong bảng (MySQL)
-- `ALTER TABLE ten_bang MODIFY COLUMN cot_2 INT AFTER cot_1` : Di chuyển cột `cot_2` xuống đứng ngay sau `cot_1` (MySQL)
-- `ALTER TABLE ten_bang RENAME COLUMN ten_cu TO ten_moi` : Đổi tên cột
-- `ALTER TABLE ten_cu RENAME TO ten_moi` : Đổi tên bảng (hoặc dùng `RENAME TABLE ten_cu TO ten_moi;`)
-- `INSERT INTO ten_bang (cot_1, cot_2) VALUES (...)` : Thêm dữ liệu mẫu vào bảng
-- `SELECT * FROM ten_bang` : Lấy toàn bộ cột và dòng của bảng
-- `SELECT cot_1, cot_2 FROM ten_bang` : Chỉ lấy một số cột cụ thể
-- `SELECT cot_1 FROM ten_bang WHERE cot_2 > 10` : Lọc dữ liệu theo điều kiện
+- `CREATE TABLE table_name (...)` : Create a new table (e.g., `CREATE TABLE students (id INT PRIMARY KEY, name VARCHAR(100), age INT);`)
+- `DROP TABLE IF EXISTS table_name` : Permanently delete the table and all data inside it
+- `TRUNCATE TABLE table_name` : Delete all data only, keeping the table structure
+- `ALTER TABLE table_name ADD new_column INT` : Add a new column to the end of the table
+- `ALTER TABLE table_name DROP COLUMN old_column` : Remove a column from the table
+- `ALTER TABLE table_name MODIFY COLUMN col_1 VARCHAR(255)` : Change a column's data type (MySQL syntax)
+- `ALTER TABLE table_name MODIFY COLUMN col_1 VARCHAR(100) FIRST` : Move a column to the first position in the table (MySQL)
+- `ALTER TABLE table_name MODIFY COLUMN col_2 INT AFTER col_1` : Move column `col_2` right after `col_1` (MySQL)
+- `ALTER TABLE table_name RENAME COLUMN old_name TO new_name` : Rename a column
+- `ALTER TABLE old_name RENAME TO new_name` : Rename a table (or use `RENAME TABLE old_name TO new_name;`)
+- `INSERT INTO table_name (col_1, col_2) VALUES (...)` : Insert sample data into the table
+- `SELECT * FROM table_name` : Retrieve all columns and rows from the table
+- `SELECT col_1, col_2 FROM table_name` : Retrieve only specific columns
+- `SELECT col_1 FROM table_name WHERE col_2 > 10` : Filter data by a condition
 
-## Chỗ mình bị kẹt và cách gỡ
+## Where I got stuck and how I fixed it
 
-Không có
+None
